@@ -5,7 +5,7 @@ My name is Elias Khanzada and I develop free software applications with a distin
 - Written in [Haskell](https://www.haskell.org/) for clarity, correctness, and beauty
 - Designed with [GNOME's](https://www.gnome.org/) understated [Adwaita design language](https://en.wikipedia.org/wiki/Adwaita_(design_language))
 - Extensible with [GNU's](https://www.gnu.org/) syntactically ascetic [Guile Scheme](https://www.gnu.org/software/guile/)
-- Packaged in [Nix](https://nixos.org/) for declarative and reproducible environments
+- Packaged with [Nix](https://nixos.org/) for declarative and reproducible environments
 
 I strive to develop applications that can be learned in moments but can grow with a user over a lifetime.
 
